@@ -1,0 +1,42 @@
+[
+    {
+        "username": "admin",
+        "password": "$2y$10$WOIBkoe6yoh3mftLkzowvefqICmuEwhVH3NNMZ0Ea8tVtRb8bZB1i"
+    },
+    {
+        "nome": "mari",
+        "senha": "$2y$10$Ltwqc2Q4at0hYqQ9GlhsCO1nRh3qQUwcOOO9QJtBY\/IP5G5HFM.Jq"
+    },
+    {
+        "nome": "mari",
+        "senha": "$2y$10$g8aSU\/fUfu0EZk7wy5wf0O\/T2Vhx1qhT60nBYjNFe43\/ZVRd2iQui"
+    },
+    {
+        "nome": "felipe",
+        "senha": "$2y$10$ePDi7UAbkSuMPpaNfbA1mOC5R7KU85MRWJwe.ay7ZQCegfWXxp30m"
+    },
+    {
+        "nome": "karol",
+        "senha": "$2y$10$LiYfi5e9X\/y7DprUTByQou4mRLdbP\/5tUvT8UvQydeMmSI58ZdCBC"
+    },
+    {
+        "nome": "mari",
+        "senha": "$2y$10$0hRqrtJRyYa7x.O.R8nAUOEo2WHBrrveZDZPmXZ05yPa1uUOv4YbK"
+    },
+    {
+        "nome": "yuri",
+        "senha": "$2y$10$D1msp6P8fCAAprfCveubleJYKUo3Fsp1Rfwxc9\/y4c7vAImYB\/3bG"
+    },
+    {
+        "nome": "yr",
+        "senha": "$2y$10$9arglbf14aZD4ZrC4wKsgevTmlyP8fndp5lW0.4eIm8yA\/PpkXX7e"
+    },
+    {
+        "username": "yurii",
+        "password": "$2y$10$Ho8iJi73cv3BSMVoT6ikaOmCaHfx6f4P0S.LZqsVsltuZHAXI7s3u"
+    },
+    {
+        "username": "yr",
+        "password": "$2y$10$9bPfnzzOMp8wMV\/qFWKknez0uiyyj7EFmzRbxyzU9Bs2nADokfDlS"
+    }
+]
